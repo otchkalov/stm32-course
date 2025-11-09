@@ -1,19 +1,5 @@
-22:57:41 **** Incremental Build of configuration Debug for project 002Debuging ****
-make -j16 all 
-arm-none-eabi-gcc "../Src/syscalls.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F407G_DISC1 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/syscalls.d" -MT"Src/syscalls.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/syscalls.o"
-arm-none-eabi-gcc -o "002Debuging.elf" @"objects.list"   -mcpu=cortex-m4 -T"/home/oleksii/STM32CubeIDE/workspace_1.19.0/workspace_pies/002Debuging/STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="002Debuging.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
-Finished building target: 002Debuging.elf
- 
-arm-none-eabi-size  002Debuging.elf 
-arm-none-eabi-objdump -h -S 002Debuging.elf  > "002Debuging.list"
-   text	   data	    bss	    dec	    hex	filename
-   6280	    164	   1900	   8344	   2098	002Debuging.elf
-Finished building: default.size.stdout
- 
-Finished building: 002Debuging.list
- 
-22:57:55 **** Incremental Build of configuration Debug for project 002Debuging ****
-make -j16 all 
+16:29:10 **** Incremental Build of configuration Debug for project 002Debuging ****
+make -j7 all 
 arm-none-eabi-size  002Debuging.elf 
    text	   data	    bss	    dec	    hex	filename
    6280	    164	   1900	   8344	   2098	002Debuging.elf
